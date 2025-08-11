@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Purple To‑Do</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1 class="app__title">To‑Do List</h1>
+        <p class="app__subtitle">Add tasks with details. Mark complete or delete anytime.</p>
+      </header>
+
+      <section class="composer" aria-label="Add a new task">
+        <form id="taskForm" autocomplete="off">
+          <div class="fields">
+            <div class="field">
+              <label for="taskTitle">Task</label>
+              <input id="taskTitle" name="taskTitle" type="text" placeholder="e.g. Buy groceries" required />
+            </div>
+            <div class="field">
+              <label for="taskDetails">Details</label>
+              <input id="taskDetails" name="taskDetails" type="text" placeholder="e.g. Milk, bread, eggs (optional)" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary" aria-label="Add task">Add Task</button>
+        </form>
+      </section>
+
+      <section class="tasks" aria-label="Tasks list">
+        <ul id="taskList" class="task-list" role="list"></ul>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
